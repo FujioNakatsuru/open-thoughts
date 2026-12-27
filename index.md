@@ -9,6 +9,10 @@ lang: ja
 
 日々の思索やAIとの対話を通じて得られた知識、思想、考察を共有する場所です。完成された結論だけでなく、問いそのものを共有し、新たな思考のきっかけを生み出すことを目的としています。
 
+## 公開テーマ
+
+[個人認知基盤（Personal Cognitive Infrastructure）](cognitive-infrastructure/index.md)
+
 ## 公開エッセイ
 
 2026年12月24日
